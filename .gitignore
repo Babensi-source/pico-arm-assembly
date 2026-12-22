@@ -1,0 +1,12 @@
+build/
+*.elf
+*.uf2
+*.bin
+*.map
+.vscode/
+.DS_Store
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
